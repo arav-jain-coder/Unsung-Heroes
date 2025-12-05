@@ -1,0 +1,50 @@
+name: unsung_heroes
+description: "Honoring the Backbone of Society - A Flutter app to recognize and celebrate unsung heroes in our communities."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Localization
+  flutter_localizations:
+    sdk: flutter
+  
+  # CHANGED: Updated to match Flutter 3.27+ requirement
+  intl: ^0.20.2
+  
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.6
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Backend & Database
+  supabase_flutter: ^2.3.0
+  http: ^1.1.2
+  shared_preferences: ^2.2.2
+  
+  # Image & File Handling
+  image_picker: ^1.0.7
+  cached_network_image: ^3.3.1
+  
+  # Notifications & Time
+  flutter_local_notifications: ^16.3.2
+  timezone: ^0.9.2
+  timeago: ^3.6.0
+  
+  # Utilities
+  share_plus: ^7.2.1
+  url_launcher: ^6.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
